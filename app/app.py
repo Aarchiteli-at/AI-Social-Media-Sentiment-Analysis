@@ -1,15 +1,14 @@
 import streamlit as st
 import joblib
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Load model
-model = joblib.load(
-    r"C:\Users\aarch\Documents\GitHub\AI-Social-Media-Sentiment-Analysis\saved_models\svm_model.pkl"
-)
+model = joblib.load(BASE_DIR / "saved_models" / "svm_model.pkl")
 
 # Load vectorizer
-tfidf = joblib.load(
-    r"C:\Users\aarch\Documents\GitHub\AI-Social-Media-Sentiment-Analysis\saved_models\tfidf_vectorizer.pkl"
-)
+tfidf = joblib.load(BASE_DIR / "saved_models" / "tfidf_vectorizer.pkl")
 
 # Title
 st.title("✈️ Airline Sentiment Analysis")
