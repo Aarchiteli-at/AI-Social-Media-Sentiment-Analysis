@@ -171,28 +171,23 @@ streamlit run app/app.py
 
 ---
 
-## Screenshots
+## 📸 Screenshots
 
 ### Home Page
 
-![alt text](image.png)
----
+![Home Page](screenshots/home.png)
 
 ### Positive Prediction
 
-![alt text](image-1.png)
-
----
+![Positive Prediction](screenshots/positive.png)
 
 ### Negative Prediction
 
-![alt text](image-2.png)
-
----
+![Negative Prediction](screenshots/negative.png)
 
 ### Neutral Prediction
 
-![alt text](image-3.png)
+![Neutral Prediction](screenshots/neutral.png)
 
 ---
 
